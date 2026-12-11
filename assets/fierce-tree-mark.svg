@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Fierce Tree Studios</title>
+  <rect width="64" height="64" rx="15" fill="#173b29"/>
+  <path fill="#d8edb5" fill-rule="evenodd" d="
+    M35 6 44 20 40 20 52 32 46 31 54 42 39 39 38 47
+    45 52 53 54 43 56 47 59 33 55 23 59 25 55 12 57 23 50
+    26 40 10 44 17 34 12 35 23 23 18 24Z
+    M20 29 29 32 28 36 23 35Z
+    M35 32 44 28 41 35 36 36Z
+    M27 43 32 39 37 42 36 45 32 43 28 46Z"/>
+</svg>
