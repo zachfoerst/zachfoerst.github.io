@@ -95,34 +95,46 @@
       <p>Privacy Policy</p>
     </div>
   </div>
-  <p class="updated">Last updated: December 4, 2026</p>
+  <p class="updated">Effective date: <strong>TBD</strong></p>
 
-  <p>LinePace is a teleprompter app made by Fierce Tree Studios. This policy explains what happens to your information when you use it. The short version: LinePace doesn't collect any, and your scripts stay on your device.</p>
+  <p>LinePace is a teleprompter app made by Fierce Tree Studios. This policy explains what happens to your information when you use it. The short version: LinePace doesn't collect any personal information, and your scripts stay on your device.</p>
 
   <h2>Information we collect</h2>
-  <p>None. LinePace has no accounts of its own and doesn't ask for your name, email address, location, contacts or any other personal information.</p>
+  <p>LinePace doesn't collect personal information. It has no accounts of its own and doesn't ask for your name, email address, location, contacts or any other personal information. The developer doesn't receive your scripts, your settings or your audio.</p>
 
   <h2>Your scripts</h2>
-  <p>Scripts you paste, import or write are saved in the app on your device. They're never sent to the developer.</p>
+  <p>Scripts you paste, import, write or import from Notion are saved in the app on your device, in your LinePace library. They aren't sent to the developer.</p>
 
   <h2>Microphone and speech recognition</h2>
-  <p>When you turn on Follow live speech, LinePace listens through the microphone and uses Apple's speech recognition to work out how fast you're speaking. Where your device supports it, recognition happens entirely on the device. On devices that don't, Apple's speech recognition may process the audio on Apple's servers under Apple's privacy policy. LinePace doesn't record or save your audio.</p>
+  <p>When you turn on Follow my voice, LinePace listens through the microphone and uses Apple's speech recognition to match the words you say to your script, so the prompt scrolls at your speaking pace. Where your device supports on-device recognition, LinePace requests it, so recognition happens on the device. On devices that don't support it, Apple's speech recognition may process the audio on Apple's servers under Apple's privacy policy. LinePace doesn't record or save your audio.</p>
+  <p>You can allow or deny microphone and speech recognition access in the Settings app at any time. Follow my voice needs both.</p>
 
   <h2>Notion</h2>
-  <p>Signing in with Notion is optional. You choose which pages LinePace can read, and the pages you import are fetched straight from Notion to your device. Notion's access token is kept in the Keychain on your device.</p>
-  <p>To finish signing in, Notion's one-time sign-in code passes through a small sign-in service run for LinePace, which swaps it for that access token. The service doesn't store the code, the token or any of your content.</p>
+  <p>Signing in with Notion is optional. You choose which pages LinePace can read, and the pages you import are fetched from Notion directly to your device. Notion's access token is stored in the Keychain on your device. You can sign out of Notion from inside the app, which removes the token.</p>
+  <p>To finish signing in, Notion's one-time sign-in code passes through a small sign-in service run for LinePace, which exchanges it for an access token. The service doesn't store the code, the token or your content. <strong>TBD:</strong> name of the hosting provider for this sign-in service, and how long its request logs are kept, if any.</p>
+  <p><strong>TBD:</strong> confirm whether Notion sign-in is enabled in the App Store version of LinePace. If it isn't, remove this section or mark it as not yet available.</p>
 
-  <h2>Analytics, ads and tracking</h2>
+  <h2>Third parties</h2>
   <p>LinePace contains no analytics, advertising or tracking code, and no third-party software development kits. It doesn't track you across other apps or websites.</p>
+  <p>The only outside services involved are:</p>
+  <ul>
+    <li><strong>Apple</strong>, for speech recognition when Follow my voice is on, under Apple's privacy policy.</li>
+    <li><strong>Notion</strong>, when you sign in and import a page, under Notion's privacy policy.</li>
+    <li><strong>The sign-in service</strong> described in the Notion section above.</li>
+  </ul>
 
   <h2>Data stored on your device</h2>
-  <p>Your scripts and settings are stored in the app, and the name of your Notion workspace is saved so the app can show you're signed in. Signing out of Notion removes the token, and deleting the app removes everything.</p>
+  <p>Your scripts and settings are stored in the app's files on your device. If you've signed in to Notion, the name of your Notion workspace is saved so the app can show you're signed in, and the access token is kept in the Keychain.</p>
+
+  <h2>How long data is kept</h2>
+  <p>Scripts stay on your device until you delete them in the app or delete the app. The Notion token stays until you sign out of Notion. Signing out removes the token from the app. Keychain items can remain on the device after the app is deleted, so sign out of Notion before deleting the app if you want the token removed.</p>
+  <p><strong>TBD:</strong> retention period for any request logs kept by the sign-in service (see the Notion section).</p>
 
   <h2>Children</h2>
   <p>LinePace doesn't collect personal information from anyone, including children.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If a future version of LinePace changes how it handles information, this page will be updated before that version is released, and the date at the top will change.</p>
+  <p>If a future version of LinePace changes how it handles information, this page will be updated before that version is released, and the effective date at the top will change.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy can be sent to <a href="mailto:rookie_skid.1s@icloud.com">rookie_skid.1s@icloud.com</a>.</p>
